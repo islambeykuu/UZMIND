@@ -1,0 +1,2 @@
+# UZMIND
+Super ai platforma
